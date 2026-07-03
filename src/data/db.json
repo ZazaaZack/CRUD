@@ -1,0 +1,109 @@
+{
+  "formularios": [
+    {
+      "id": 1,
+      "nombre": "Formulario prueba",
+      "descripcion": "Prueba de ids numericos",
+      "categorias": [
+        {
+          "id": 1,
+          "titulo": "Categoria 1",
+          "orden": 0,
+          "preguntas": [
+            {
+              "id": 1,
+              "enunciado": "Pregunta 1",
+              "imagen": null,
+              "orden": 0
+            }
+          ]
+        }
+      ],
+      "revision": 1,
+      "fechaCreacion": "2026-06-24T16:46:29.990Z",
+      "activo": false
+    },
+    {
+      "id": 2,
+      "nombre": "Formulario de inspeccin",
+      "descripcion": "Inspección de seguridad general",
+      "categorias": [
+        {
+          "id": 2,
+          "titulo": "Seguridad",
+          "orden": 0,
+          "preguntas": [
+            {
+              "id": 2,
+              "enunciado": "¿Se usan cascos?",
+              "imagen": null,
+              "orden": 0
+            },
+            {
+              "id": 2,
+              "enunciado": "¿Hay extintores disponibles?",
+              "imagen": null,
+              "orden": 1
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "titulo": "Limpieza",
+          "orden": 1,
+          "preguntas": [
+            {
+              "id": 2,
+              "enunciado": "¿El área está limpia?",
+              "imagen": null,
+              "orden": 0
+            }
+          ]
+        }
+      ],
+      "revision": 1,
+      "fechaCreacion": "2026-06-24T20:41:13.353Z",
+      "activo": true
+    },
+    {
+      "id": 3,
+      "idPadre": 1,
+      "nombre": "Formulario prueba AHORA CAMBIADO",
+      "descripcion": "Prueba de ids numericos",
+      "categorias": [
+        {
+          "id": 3,
+          "titulo": "Categoria 1",
+          "orden": 0,
+          "preguntas": [
+            {
+              "id": 3,
+              "enunciado": "Pregunta 1",
+              "imagen": null,
+              "orden": 0
+            }
+          ]
+        }
+      ],
+      "revision": 2,
+      "fechaCreacion": "2026-06-24T20:43:17.223Z",
+      "activo": true
+    }
+  ],
+  "respuestasFormularios": [
+    {
+      "id": 4,
+      "formularioId": 2,
+      "empresaId": "empresa123",
+      "revision": 1,
+      "respuestas": [
+        {
+          "preguntaId": "preg001",
+          "respuesta": "Cumple"
+        }
+      ],
+      "fechaRealizacion": "2026-06-24T20:47:21.977Z",
+      "observaciones": null
+    }
+  ]
+}

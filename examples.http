@@ -1,0 +1,233 @@
+### EJEMPLOS DE SOLICITUDES HTTP
+# Puedes usar este archivo con extensiones como REST Client o Thunder Client en VS Code
+
+### URL base
+@baseUrl = http://localhost:3000/api
+
+###
+
+### 1. CREAR UN FORMULARIO
+POST {{baseUrl}}/formularios
+Content-Type: application/json
+
+{
+  "nombre": "Formulario de Inspección de Seguridad",
+  "descripcion": "Evaluación de cumplimiento de normas de seguridad industrial",
+  "categorias": [
+    {
+      "titulo": "Equipo de Protección Personal (EPP)",
+      "preguntas": [
+        {
+          "enunciado": "¿Los trabajadores usan casco de seguridad?",
+          "imagen": null
+        },
+        {
+          "enunciado": "¿Se dispone de guantes de protección?",
+          "imagen": null
+        },
+        {
+          "enunciado": "¿Hay chaleco reflectivo disponible?",
+          "imagen": null
+        }
+      ]
+    },
+    {
+      "titulo": "Condiciones del Lugar de Trabajo",
+      "preguntas": [
+        {
+          "enunciado": "¿El área de trabajo está limpia y organizada?",
+          "imagen": null
+        },
+        {
+          "enunciado": "¿Las zonas de riesgo están debidamente señalizadas?",
+          "imagen": null
+        }
+      ]
+    },
+    {
+      "titulo": "Documentación y Registros",
+      "preguntas": [
+        {
+          "enunciado": "¿Se mantiene un registro de accidentes?",
+          "imagen": null
+        }
+      ]
+    }
+  ]
+}
+
+###
+
+### 2. OBTENER TODOS LOS FORMULARIOS
+GET {{baseUrl}}/formularios
+
+###
+
+### 3. OBTENER UN FORMULARIO ESPECÍFICO
+# Reemplaza abc123xyz con un ID real
+GET {{baseUrl}}/formularios/abc123xyz
+
+###
+
+### 4. REGISTRAR RESPUESTAS DE UN FORMULARIO
+# Reemplaza abc123xyz con un ID real
+POST {{baseUrl}}/formularios/abc123xyz/respuestas
+Content-Type: application/json
+
+{
+  "empresaId": "empresa_coca_cola_001",
+  "observaciones": "Inspección realizada el 15 de enero. Se encontraron algunas deficiencias menores.",
+  "respuestas": [
+    {
+      "preguntaId": "preg001",
+      "respuesta": "Cumple"
+    },
+    {
+      "preguntaId": "preg002",
+      "respuesta": "Cumple"
+    },
+    {
+      "preguntaId": "preg003",
+      "respuesta": "No cumple"
+    },
+    {
+      "preguntaId": "preg004",
+      "respuesta": "Cumple"
+    },
+    {
+      "preguntaId": "preg005",
+      "respuesta": "Cumple"
+    },
+    {
+      "preguntaId": "preg006",
+      "respuesta": "N/A"
+    }
+  ]
+}
+
+###
+
+### 5. OBTENER FORMULARIO REALIZADO POR UNA EMPRESA
+# Retorna el formulario con las respuestas de la empresa
+GET {{baseUrl}}/formularios/abc123xyz/empresa/empresa_coca_cola_001
+
+###
+
+### 6. OBTENER TODAS LAS RESPUESTAS DE UNA EMPRESA
+GET {{baseUrl}}/formularios/empresa/empresa_coca_cola_001/respuestas
+
+###
+
+### 7. ACTUALIZAR UN FORMULARIO (CREAR NUEVA VERSIÓN)
+# Reemplaza abc123xyz con un ID real
+PUT {{baseUrl}}/formularios/abc123xyz
+Content-Type: application/json
+
+{
+  "nombre": "Formulario de Inspección de Seguridad v2.0",
+  "descripcion": "Versión actualizada con nuevas preguntas",
+  "categorias": [
+    {
+      "titulo": "Equipo de Protección Personal (EPP)",
+      "preguntas": [
+        {
+          "enunciado": "¿Los trabajadores usan casco de seguridad?",
+          "imagen": null
+        },
+        {
+          "enunciado": "¿Se dispone de guantes de protección?",
+          "imagen": null
+        },
+        {
+          "enunciado": "¿Hay chaleco reflectivo disponible?",
+          "imagen": null
+        },
+        {
+          "enunciado": "¿Se usan gafas de protección cuando es necesario?",
+          "imagen": null
+        }
+      ]
+    },
+    {
+      "titulo": "Condiciones del Lugar de Trabajo",
+      "preguntas": [
+        {
+          "enunciado": "¿El área de trabajo está limpia y organizada?",
+          "imagen": null
+        },
+        {
+          "enunciado": "¿Las zonas de riesgo están debidamente señalizadas?",
+          "imagen": null
+        }
+      ]
+    }
+  ]
+}
+
+###
+
+### 8. CREAR OTRO FORMULARIO
+POST {{baseUrl}}/formularios
+Content-Type: application/json
+
+{
+  "nombre": "Formulario de Auditoría Ambiental",
+  "descripcion": "Evaluación de cumplimiento de normas ambientales",
+  "categorias": [
+    {
+      "titulo": "Gestión de Residuos",
+      "preguntas": [
+        {
+          "enunciado": "¿Se clasifican correctamente los residuos?",
+          "imagen": null
+        },
+        {
+          "enunciado": "¿Hay contenedores para reciclaje?",
+          "imagen": null
+        }
+      ]
+    },
+    {
+      "titulo": "Contaminación del Aire",
+      "preguntas": [
+        {
+          "enunciado": "¿Se monitorean las emisiones?",
+          "imagen": null
+        }
+      ]
+    }
+  ]
+}
+
+###
+
+### 9. REGISTRAR RESPUESTAS PARA OTRA EMPRESA
+# Primero necesitas obtener el ID del segundo formulario creado en el paso 8
+POST {{baseUrl}}/formularios/def456uvw/respuestas
+Content-Type: application/json
+
+{
+  "empresaId": "empresa_petrobras_001",
+  "observaciones": "Auditoría ambiental completada satisfactoriamente",
+  "respuestas": [
+    {
+      "preguntaId": "preg001",
+      "respuesta": "Cumple"
+    },
+    {
+      "preguntaId": "preg002",
+      "respuesta": "Cumple"
+    },
+    {
+      "preguntaId": "preg003",
+      "respuesta": "No cumple"
+    }
+  ]
+}
+
+###
+
+### 10. CONSULTAR TODAS LAS RESPUESTAS DE UNA EMPRESA
+GET {{baseUrl}}/formularios/empresa/empresa_petrobras_001/respuestas
+
+###

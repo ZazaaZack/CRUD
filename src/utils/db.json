@@ -1,0 +1,89 @@
+{
+  "formularios": [
+    {
+      "id": "mqsawkegq3ij9sad4l",
+      "nombre": "Formulario de inspección",
+      "descripcion": "Inspección de seguridad industrial",
+      "categorias": [
+        {
+          "id": "mqsawkegzibobxnftg",
+          "titulo": "Seguridad",
+          "orden": 0,
+          "preguntas": [
+            {
+              "id": "mqsawkegfuq5hlqo4h",
+              "enunciado": "¿Se usan cascos?",
+              "imagen": null,
+              "orden": 0
+            },
+            {
+              "id": "mqsawkegvtr19guk45s",
+              "enunciado": "¿Hay extintores disponibles?",
+              "imagen": null,
+              "orden": 1
+            }
+          ]
+        },
+        {
+          "id": "mqsawkeg476w422bcak",
+          "titulo": "Limpieza",
+          "orden": 1,
+          "preguntas": [
+            {
+              "id": "mqsawkegq6g8v1fk5of",
+              "enunciado": "¿El área está limpia?",
+              "imagen": null,
+              "orden": 0
+            }
+          ]
+        }
+      ],
+      "revision": 1,
+      "fechaCreacion": "2026-06-24T16:41:59.368Z",
+      "activo": true
+    },
+    {
+      "id": "mqsaxzic0hfymjbwmiwg",
+      "nombre": "Formulario de inspección",
+      "descripcion": "Inspección de seguridad industrial",
+      "categorias": [
+        {
+          "id": "mqsaxzic2fynwqfujre",
+          "titulo": "Seguridad",
+          "orden": 0,
+          "preguntas": [
+            {
+              "id": "mqsaxzic2m27hqbtntv",
+              "enunciado": "¿Se usan cascos?",
+              "imagen": null,
+              "orden": 0
+            },
+            {
+              "id": "mqsaxzicziaeb6l4ki",
+              "enunciado": "¿Hay extintores disponibles?",
+              "imagen": null,
+              "orden": 1
+            }
+          ]
+        },
+        {
+          "id": "mqsaxzicwpsntn0zmt",
+          "titulo": "Limpieza",
+          "orden": 1,
+          "preguntas": [
+            {
+              "id": "mqsaxzicjeoqtbuqro",
+              "enunciado": "¿El área está limpia?",
+              "imagen": null,
+              "orden": 0
+            }
+          ]
+        }
+      ],
+      "revision": 1,
+      "fechaCreacion": "2026-06-24T16:43:05.604Z",
+      "activo": true
+    }
+  ],
+  "respuestasFormularios": []
+}
